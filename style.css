@@ -1,0 +1,64 @@
+/*Estilização Geral*/
+body{
+    background-color: rgb(0, 125, 209);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    color: rgb(198, 23, 201);
+}
+/*Container Tabele*/
+.table-container{
+    width: 100%;
+    max-width: 1000px;
+    background-color: rgb(246, 237, 226);
+    border-radius: 8px;
+}
+/*titulo*/
+.table-header{
+    background-color: rgb(148, 0, 240);
+    padding: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+/*Estilo da Tabela*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+th,td{
+    padding: 15px 20px;
+    border-bottom: 1px solid antiquewhite;
+}
+/*Cabeçalho da Tabela*/
+thead th{
+    background-color: rgb(45, 241, 228);
+    color: rgb(49, 49, 58);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+/*Linha Zebrada*/
+tbody tr:nth-child(even){
+    background-color: rgb(45, 50, 50);
+}
+tbody tr:hover{
+    background-color: rgb(111, 90, 100);
+    transition: 0.3s; 
+}
+/*Barra de Situação*/
+.situacao{
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+.situacao.aprovado{
+    background-color: rgb(97, 10, 219);
+    color: rgb(0, 0, 0);
+}
+.situacao.reprovado{
+    background-color: rgb(240, 136, 136);
+    color:rgb(27, 24, 24) ;
+}
